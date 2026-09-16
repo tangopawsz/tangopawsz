@@ -6,6 +6,7 @@
 
 <p align="center"><img width="252" height="21" alt="ptstangotek" src="https://github.com/user-attachments/assets/6c58a68d-2d93-4d0c-9056-7ecd4867839f" />
 
+<p align="center"><img width="2048" height="2048" alt="SHELLVISIONBANNER" src="https://github.com/user-attachments/assets/1c76187b-b879-47cf-8432-25185962b7c9" />
 
 
 
