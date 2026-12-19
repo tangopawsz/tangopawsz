@@ -6,7 +6,6 @@ reworking
 
 
 
-<p align="center"><img width="2048" height="2048" alt="shellybanner" src="https://github.com/user-attachments/assets/4bb63247-8004-495b-8a6f-18965418610e" />
 
 
 
